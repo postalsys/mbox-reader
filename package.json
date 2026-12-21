@@ -3,8 +3,13 @@
     "version": "1.2.1",
     "description": "Read mbox file as a stream",
     "main": "lib/mbox-reader.js",
+    "types": "lib/mbox-reader.d.ts",
+    "files": [
+        "lib",
+        "examples"
+    ],
     "scripts": {
-        "test": "grunt",
+        "test": "grunt && tsc -p test/tsconfig.json",
         "update": "rm -rf node_modules package-lock.json && ncu -u && npm install"
     },
     "repository": {
@@ -18,12 +23,14 @@
     "author": "Andris Reinman",
     "license": "MIT",
     "devDependencies": {
+        "@types/node": "26.6.12",
         "eslint": "8.57.0",
         "eslint-config-nodemailer": "1.2.0",
         "eslint-config-prettier": "10.2.0",
         "grunt": "1.6.3",
         "grunt-cli": "1.5.0",
-        "grunt-eslint": "24.3.0"
+        "grunt-eslint": "24.3.0",
+        "typescript": "7.1.2"
     },
     "dependencies": {
         "libmime": "5.6.5"

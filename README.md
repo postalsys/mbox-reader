@@ -39,6 +39,9 @@ Generator yields objects with the following properties:
 -   **flags** an Array of IMAP compatible flags derived from Status or X-Status headers
 -   **labels** an Array of Gmail labels (ie. mailbox names) from X-Gmail-Labels headers
 -   **headers** a Map of headers where key is a lowercase header key and value is an array of header lines for this key (without the key prefix)
+-   **readSize** number of input bytes processed so far (after decompression when `gz` is set)
+
+TypeScript declarations ship with the package (`MboxMessage`, `MboxReaderOptions`, and the `MboxReader` transform stream).
 
 **Example**
 
