@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/postalsys/mbox-reader/compare/v1.2.1...v1.3.0) (2026-12-21)
+
+
+### Features
+
+* ship TypeScript declarations ([1925d14](https://github.com/postalsys/mbox-reader/commit/1925d145b9b7df17e82712abef674c105eb81bc4))
+
 ## [1.2.1](https://github.com/postalsys/mbox-reader/compare/v1.2.0...v1.2.1) (2026-12-19)
 
 
