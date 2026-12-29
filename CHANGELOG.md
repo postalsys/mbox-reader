@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/postalsys/mbox-reader/compare/v1.3.0...v1.3.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* update dependencies ([1e37cbc](https://github.com/postalsys/mbox-reader/commit/1e37cbca9b9686261f9a4d2362faea93efb5c9f9))
+
 ## [1.3.0](https://github.com/postalsys/mbox-reader/compare/v1.2.1...v1.3.0) (2026-12-21)
 
 
