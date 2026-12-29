@@ -33,6 +33,6 @@
         "typescript": "7.1.2"
     },
     "dependencies": {
-        "libmime": "5.6.5"
+        "libmime": "5.6.6"
     }
 }
